@@ -1,7 +1,5 @@
 # AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception
 
-**ICLR 2027** · [Paper on OpenReview](https://openreview.net/forum?id=Yo57XNCOA2) · [Citation](#citation)
-
 **He Yao, Yujie Lu, Yisong Liu, Lingzhu Deng, Shixi Yao, Junlong Cheng, Min Zhu**
 
 Sichuan University · Nanjing University of Aeronautics and Astronautics
@@ -30,17 +28,4 @@ AnyVIA is a **299K-parameter adapter** for visible and infrared imagery from unm
 
 We thank the authors of [NAF](https://github.com/valeoai/NAF) and [AnyUp](https://github.com/wimmerth/anyup) for their work on feature upsampling and for making their code and pretrained models publicly available.
 
-## Citation
 
-If you use AnyVIA in your research, please cite our ICLR 2027 paper.
-
-```bibtex
-@inproceedings{yao2027anyvia,
-  title     = {{AnyVIA}: A Universal Visible-Infrared Adapter for {UAV} Perception},
-  author    = {Yao, He and Lu, Yujie and Liu, Yisong and Deng, Lingzhu and
-               Yao, Shixi and Cheng, Junlong and Zhu, Min},
-  booktitle = {The Fifteenth International Conference on Learning Representations},
-  year      = {2027},
-  url       = {https://openreview.net/forum?id=Yo57XNCOA2}
-}
-```
