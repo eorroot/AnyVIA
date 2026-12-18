@@ -10,7 +10,7 @@ Sichuan University · Nanjing University of Aeronautics and Astronautics
 
 AnyVIA is a **299K-parameter adapter** for visible and infrared imagery from unmanned aerial vehicles (UAVs). We pretrain it once and reuse the same frozen weights across vision encoders and downstream tasks.
 
-![AnyVIA architecture showing how paired visible and infrared images guide feature upsampling in two parallel branches.](figure2.png)
+![Overview of AnyVIA](./figure2%5B1%5D.png)
 
 *Figure 2. We build UAVRGBT235K, pretrain AnyVIA on paired visible and infrared images, and train only the task heads for downstream perception.*
 
