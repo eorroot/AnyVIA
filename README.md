@@ -1,5 +1,7 @@
 # AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception
 
+**ICLR 2027** · [arXiv:2612.29882](https://arxiv.org/abs/2612.29882) · [PDF](https://arxiv.org/pdf/2612.29882) · [BibTeX](./AnyVIA.bib)
+
 **He Yao, Yujie Lu, Yisong Liu, Lingzhu Deng, Shixi Yao, Junlong Cheng, Min Zhu**
 
 Sichuan University · Nanjing University of Aeronautics and Astronautics
@@ -10,7 +12,7 @@ AnyVIA is a **299K-parameter adapter** for visible and infrared imagery from unm
 
 ![Overview of AnyVIA](./figure2%5B1%5D.png)
 
-*Figure 2. We build UAVRGBT235K, pretrain AnyVIA on paired visible and infrared images, and train only the task heads for downstream perception.*
+*[Figure 2](https://arxiv.org/pdf/2612.29882#page=4). We build UAVRGBT235K, pretrain AnyVIA on paired visible and infrared images, and train only the task heads for downstream perception.*
 
 ### Highlights
 
@@ -20,6 +22,7 @@ AnyVIA is a **299K-parameter adapter** for visible and infrared imagery from unm
 
 ## Release checklist
 
+- [x] Publish the [paper on arXiv](https://arxiv.org/abs/2612.29882).
 - [ ] Release **code** for training, inference and evaluation, along with setup instructions.
 - [ ] Release **pretrained weights** and instructions for loading AnyVIA.
 - [ ] Release **UAVRGBT235K annotations** and instructions for obtaining the source images under the original datasets’ terms.
@@ -27,5 +30,3 @@ AnyVIA is a **299K-parameter adapter** for visible and infrared imagery from unm
 ## Acknowledgements
 
 We thank the authors of [NAF](https://github.com/valeoai/NAF) and [AnyUp](https://github.com/wimmerth/anyup) for their work on feature upsampling and for making their code and pretrained models publicly available.
-
-
