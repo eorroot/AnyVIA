@@ -1,6 +1,6 @@
 # AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception
 
-**ICLR 2027** · [arXiv:2612.29882](https://arxiv.org/abs/2612.29882) · [PDF](https://arxiv.org/pdf/2612.29882) · [BibTeX](./AnyVIA.bib)
+**ICLR 2027** · [arXiv:2612.29882](https://arxiv.org/abs/2612.29882) · [BibTeX](./AnyVIA.bib)
 
 **He Yao, Yujie Lu, Yisong Liu, Lingzhu Deng, Shixi Yao, Junlong Cheng, Min Zhu**
 
@@ -22,7 +22,6 @@ AnyVIA is a **299K-parameter adapter** for visible and infrared imagery from unm
 
 ## Release checklist
 
-- [x] Publish the [paper on arXiv](https://arxiv.org/abs/2612.29882).
 - [ ] Release **code** for training, inference and evaluation, along with setup instructions.
 - [ ] Release **pretrained weights** and instructions for loading AnyVIA.
 - [ ] Release **UAVRGBT235K annotations** and instructions for obtaining the source images under the original datasets’ terms.
