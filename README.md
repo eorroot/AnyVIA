@@ -1,6 +1,6 @@
 # AnyVIA: A Universal Visible-Infrared Adapter for UAV Perception
 
-**ICLR 2027** · [arXiv:2612.29882](https://arxiv.org/abs/2612.29882) · [BibTeX](./AnyVIA.bib)
+**ICLR 2027** · [arXiv](https://arxiv.org/abs/2612.29882) · [BibTeX](./AnyVIA.bib)
 
 **He Yao, Yujie Lu, Yisong Liu, Lingzhu Deng, Shixi Yao, Junlong Cheng, Min Zhu**
 
